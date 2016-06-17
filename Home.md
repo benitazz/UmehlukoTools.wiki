@@ -13,7 +13,9 @@ The options available are as follows:
   * Support - This are for ambulance, blood and etc 
   * Modifiers - This option is for loading modifiers.
 
-More Info to Come
+More Info to Come!!! Watch the space.
+
+
 Regards,
 Ben
 
